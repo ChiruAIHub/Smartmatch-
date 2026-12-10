@@ -1,0 +1,6 @@
+{
+  "name": "SmartMatch Campus",
+  "description": "AI-powered campus lost and found platform with verified recovery workflows and Gemini multimodal item matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
